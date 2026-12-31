@@ -1,4 +1,4 @@
-const CACHE = 'albair-v11';
+const CACHE = 'albair-v12';
 const ASSETS = ['./', './index.html', './icon.svg', './icon-180.png', './icon-512.png', './manifest.webmanifest'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()).catch(() => {}));
